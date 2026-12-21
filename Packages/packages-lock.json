@@ -291,6 +291,13 @@
       },
       "url": "https://packages.unity.com"
     },
+    "com.xiomi403.foldersetup": {
+      "version": "https://github.com/Xiomi403/FolderSetup.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "2f2f1f1f014ad585e42194a8eecdde0368ed8ca1"
+    },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
       "depth": 0,
