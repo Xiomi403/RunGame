@@ -298,6 +298,13 @@
       "dependencies": {},
       "hash": "2f2f1f1f014ad585e42194a8eecdde0368ed8ca1"
     },
+    "com.xiomi403.hierarchysetup": {
+      "version": "https://github.com/Xiomi403/HierarchySetup.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "a28687d682b19590b90418f51fc43fd6be757c83"
+    },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
       "depth": 0,
